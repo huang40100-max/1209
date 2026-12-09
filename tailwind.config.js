@@ -1,0 +1,2 @@
+/** @type {import('tailwindcss').Config} */
+export default { content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'], theme: { extend: { colors: { cinema: '#09090b', redline: '#e50914' }, fontFamily: { display: ['Oswald', 'sans-serif'], sans: ['Noto Sans TC', 'sans-serif'] } } }, plugins: [] }

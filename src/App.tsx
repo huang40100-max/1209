@@ -39,8 +39,8 @@ export default function App() {
         console.warn('Could not load generated artwork:', path, error)
       }
     }
-    void loadArtwork('/images/interstellar-hero-ai.webp.b64', setHeroImage)
-    void loadArtwork('/images/interstellar-gallery-ai.webp.b64', setGalleryImage)
+    void loadArtwork(import.meta.env.BASE_URL + 'images/interstellar-hero-ai.webp.b64', setHeroImage)
+    void loadArtwork(import.meta.env.BASE_URL + 'images/interstellar-gallery-ai.webp.b64', setGalleryImage)
     return () => { active = false }
   }, [])
 
